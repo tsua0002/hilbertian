@@ -2,7 +2,7 @@
 | ID | Statement | Status |
 |---|---|---|
 | ALG-001 | (x²+y²)² = (2/3)(x⁴+y⁴)+(1/6)((x+y)⁴+(x-y)⁴) | classical identity; Lean candidate |
-| ALG-002 | (x²+y²)² = (8/9)x⁴+(1/9)(x+√3 y)⁴+(1/9)(x-√3 y)⁴ | classical identity; Lean candidate |
+| ALG-002 | (x²+y²)² = (8/9)x⁴+(1/18)(x+√3 y)⁴+(1/18)(x-√3 y)⁴ | classical identity; Lean candidate |
 | ALG-003 | Minimum N for isometric ℓ₂² into ℓ₄^N is 3 | known; proof to formalize |
 | ALG-004 | Minimum N for isometric ℓ₂^n into ℓ_{2k}^N | research family; exact open instances require literature audit |
 | ANA-001 | Linear forms on Euclidean balls have Lp norm proportional to Euclidean coefficient norm | classical; formalization pending |
