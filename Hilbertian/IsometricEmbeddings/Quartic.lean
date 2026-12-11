@@ -13,13 +13,13 @@ theorem quartic_four (x y : ℝ) :
 theorem quartic_three (x y s : ℝ) (hs : s^2 = 3) :
     (x^2 + y^2)^2 =
       (8/9 : ℝ) * x^4 +
-      (1/9 : ℝ) * ((x+s*y)^4 + (x-s*y)^4) := by
+      (1/18 : ℝ) * ((x+s*y)^4 + (x-s*y)^4) := by
   have hs4 : s^4 = 9 := by
     calc
       s^4 = (s^2)^2 := by ring
       _ = 9 := by rw [hs]; norm_num
-  linear_combination -(4/3 : ℝ) * x^2 * y^2 * hs -
-    (2/9 : ℝ) * y^4 * hs4
+  linear_combination -(2/3 : ℝ) * x^2 * y^2 * hs -
+    (1/9 : ℝ) * y^4 * hs4
 
 #print axioms quartic_four
 #print axioms quartic_three
