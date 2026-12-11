@@ -7,6 +7,10 @@ fi
 export PATH="$HOME/.elan/bin:$PATH"
 elan toolchain install "$(cat lean-toolchain)"
 lean --version
-lake update
-lake exe cache get
+if [[ "${1:-}" == --from-source ]]; then
+  MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
+else
+  lake update
+  lake exe cache get
+fi
 lake build

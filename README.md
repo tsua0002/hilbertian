@@ -17,6 +17,8 @@ These are classical calculations, not novelty claims.
 Determine or improve bounds for the minimum N such that ℓ₂^n embeds linearly and isometrically into ℓ_{2k}^N. Equivalently, find positive sums of even powers of real linear forms representing (X₁²+…+Xₙ²)^k. This connects cubature, projective designs and polynomial identities.
 
 ## Getting started
-Read AGENTS.md and ROADMAP.md. Run bash scripts/setup.sh in a network-enabled setup phase, then lake build. The initial Lean scaffold is uncompiled; the first Codex task is to verify it and commit the dependency lockfile.
+Read `AGENTS.md` and `ROADMAP.md`. Run `bash scripts/setup.sh` to install the pinned toolchain, fetch dependencies, and build the project.
+
+If the Mathlib cache server is unreachable, run `bash scripts/setup.sh --from-source`. Lake still fetches the pinned Git dependencies when needed and builds the required modules locally.
 
 See Problems/README.md for the research register. See literature/README.md for starting references. No new mathematical result is claimed at initialization.
