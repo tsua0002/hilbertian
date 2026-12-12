@@ -1,1 +1,2 @@
 import Hilbertian.IsometricEmbeddings.Quartic
+import Hilbertian.IsometricEmbeddings.LpTwo
