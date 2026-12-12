@@ -1,8 +1,11 @@
-import Mathlib
+import Mathlib.Data.Real.Basic
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Ring
 
 namespace Hilbertian
 
-/-- Four-direction quartic identity; candidate pending compiler verification. -/
+/-- Four-direction quartic identity. -/
 theorem quartic_four (x y : ℝ) :
     (x^2 + y^2)^2 =
       (2/3 : ℝ) * (x^4 + y^4) +
