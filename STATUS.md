@@ -1,4 +1,6 @@
 # Status
+
+Register update (documentation only, no Lean change, not rebuilt): ALG-001 and ALG-002 now point to the theorems that already prove them, ALG-003 is marked classical as well as formally verified, and Reznick (1992) is added to the bibliography as the primary reference for ALG-004. Next task unchanged: literature audit of exact minima before choosing an open (n,k).
 The source build succeeded with Lean v4.19.0 (`6caaee842e94`) and Mathlib v4.19.0 (`c44e0c8ee63ca166450922a373c7409c5d26b00b`). The project checkout started from `94c008f` and includes the generated `lake-manifest.json`.
 
 `bash scripts/setup.sh --from-source` completed successfully. The default cache download returned HTTP 403 for `lakecache.blob.core.windows.net` in the Cloud environment.
