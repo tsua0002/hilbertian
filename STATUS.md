@@ -1,6 +1,9 @@
 # Status
 
-Register update (documentation only, no Lean change, not rebuilt): ALG-001 and ALG-002 now point to the theorems that already prove them, ALG-003 is marked classical as well as formally verified, and Reznick (1992) is added to the bibliography as the primary reference for ALG-004. Next task unchanged: literature audit of exact minima before choosing an open (n,k).
+Register update (documentation only, no Lean change, not rebuilt): ALG-001 and ALG-002 now point to the theorems that already prove them, ALG-003 is marked classical as well as formally verified, and Reznick (1992) is added to the bibliography as the primary reference for ALG-004. The literature audit of exact minima that was listed as the next task is now done; see the next paragraph.
+
+ALG-004 literature audit done (documentation and scratch experiments only, no Lean change, not rebuilt): see `docs/research/ALG-004-minima-audit.md` and `experiments/ALG-004/`. Exact values recorded for n ≤ 8, p ∈ {4,6,8,10} where known, e.g. N(4,4)=11, N(3,6)=11, N(3,8)=16, N(7,4)=28, N(8,6)=120. Open ranges include N(8,4) ∈ [37,51], N(4,6) ∈ [21,23], N(4,10) ∈ [57,60], and N(3,10) ∈ [22,31], where 31 is an exact icosahedral certificate computed in the audit. Numerical evidence only, not certified: N(8,4) ≤ 44 (a 45-term solution is non-degenerate) and N(3,10) ≤ 24. Local search finds nothing for N(4,6) at 21 or 22. Next task: certify the numerical N(8,4) ≤ 45 / 44 (top candidate) and N(3,10) ≤ 24 by interval or exact arithmetic, then attack N(4,6) ∈ [21,23]. In parallel, formalize the general lower bound N(n,2k) ≥ C(n+k−1,k) in Lean.
+
 The source build succeeded with Lean v4.19.0 (`6caaee842e94`) and Mathlib v4.19.0 (`c44e0c8ee63ca166450922a373c7409c5d26b00b`). The project checkout started from `94c008f` and includes the generated `lake-manifest.json`.
 
 `bash scripts/setup.sh --from-source` completed successfully. The default cache download returned HTTP 403 for `lakecache.blob.core.windows.net` in the Cloud environment.
