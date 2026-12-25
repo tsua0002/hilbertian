@@ -1,2 +1,5 @@
 import Hilbertian.IsometricEmbeddings.Quartic
 import Hilbertian.IsometricEmbeddings.LpTwo
+import Hilbertian.IsometricEmbeddings.PowerRepresentation
+import Hilbertian.IsometricEmbeddings.LowerBound
+import Hilbertian.IsometricEmbeddings.Icosahedral

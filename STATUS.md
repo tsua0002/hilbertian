@@ -1,5 +1,22 @@
 # Status
 
+## ALG-005 and ALG-006
+
+Branch `claude/dazzling-cerf-kcvj0f`, started from `1c3d20c`. `bash scripts/setup.sh` succeeded with the Mathlib cache (no HTTP 403 in this environment), with Lean v4.19.0 (`6caaee842e94`) and Mathlib `c44e0c8ee63c`. `lake build` succeeds on this branch.
+
+- `Hilbertian.nonempty_evenLp_embedding_iff`: Mathlib linear isometries from `EuclideanSpace ℝ (Fin n)` to `PiLp (2k)` on `Fin N → ℝ` exist exactly when `‖x‖^(2k)` is a sum of N `2k`-th powers of linear forms (`IsPowerRepresentation`). This covers the equivalence of ROADMAP step 2.
+- `Hilbertian.IsPowerRepresentation.choose_le` and `Hilbertian.choose_le_of_evenLp_embedding`: N ≥ C(n+k-1, k). The proof uses rotation invariance of the degree-2k moments and reflections, without integration.
+- `Hilbertian.succ_le_of_plane_evenLp_embedding`: N ≥ k+1 when n = 2.
+- `Hilbertian.least_l2_l4_dimension_three`: the least N for ℓ₂³ into ℓ₄^N is 6.
+
+`#print axioms` reports only `propext`, `Classical.choice` and `Quot.sound` for all of them. All results are classical; no novelty is claimed.
+
+The older `LpTwo.lean` still uses its own coordinate norms; the bridge to `EvenLp 2 N` is not written.
+
+Next: independent review of this branch and the ALG-007 upper bound, both described in `handoffs/ALG-007.md`.
+
+## Earlier work
+
 Register update (documentation only, no Lean change, not rebuilt): ALG-001 and ALG-002 now point to the theorems that already prove them, ALG-003 is marked classical as well as formally verified, and Reznick (1992) is added to the bibliography as the primary reference for ALG-004. Next task unchanged: literature audit of exact minima before choosing an open (n,k).
 The source build succeeded with Lean v4.19.0 (`6caaee842e94`) and Mathlib v4.19.0 (`c44e0c8ee63ca166450922a373c7409c5d26b00b`). The project checkout started from `94c008f` and includes the generated `lake-manifest.json`.
 
